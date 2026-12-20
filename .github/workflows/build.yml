@@ -1,0 +1,41 @@
+name: Watchy collection
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md','preview.png']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  watchy:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        board: [watchy-v20, watchy-v3, offline-v3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate 21600 frames and selector wrap
+        run: g++ -O2 -std=c++14 qa/render.cpp -o render && ./render > frames
+      - run: python -m pip install platformio==6.2.0
+      - name: Compile
+        run: |
+          if [ "${{ matrix.board }}" = offline-v3 ]; then
+            python offline/build.py
+          else
+            pio run -e ${{ matrix.board }}
+          fi
+      - name: Check V3 image
+        if: matrix.board == 'watchy-v3'
+        run: python qa/gallery_v3.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: collection-${{ matrix.board }}
+          path: |
+            .pio/build/*/firmware.bin
+            .pio/build/*/collection-watchy-v3-merged.bin
+            offline/.pio/build/*/Collection-V3-Offline-1.0.0.bin
+          if-no-files-found: error

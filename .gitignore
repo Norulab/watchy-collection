@@ -1,0 +1,5 @@
+.pio/
+__pycache__/
+offline/test_ui.py
+frames
+render
