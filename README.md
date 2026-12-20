@@ -1,3 +1,5 @@
+<a href="https://norulab.com/en/watch-faces/#atelier-15"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="56" height="56" alt="Norulab"></a>
+
 # Norulab • Watchy Collection
 
 Fifteen faces in one firmware for the SQFMI Watchy v2.0 and V3. Press **Down** on the clock to move forward or **Up** to go back. The sequence wraps and the selection survives deep sleep. A reset returns to Quai 08. The Watchy menu keeps its normal controls.
@@ -35,3 +37,7 @@ The host renderer and selector tests check 1,440 minute values for each of the 1
 [Build status](https://github.com/Norulab/watchy-collection/actions) · [Watchy setup](https://watchy.sqfmi.com/docs/getting-started/) · [Norulab](https://norulab.com/en/watch-faces/)
 
 Copyright 2026 Norulab. The watchface and build scripts are released under [GPL version 3](COPYING). The offline V3 driver incorporates SQFMI Watchy with its own licence and DSEG notices in offline/lib/WatchyOffline. Third-party framework and library licences remain applicable.
+
+## More from Norulab
+
+[Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for an e-paper display](https://norulab.com/en/watch-faces/#watch-face-licensing).
