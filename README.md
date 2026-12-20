@@ -43,3 +43,7 @@ Copyright 2026 Norulab. The watchface and build scripts are released under [GPL 
 ## More from Norulab
 
 [Explore the Atelier collection](https://norulab.com/en/watch-faces/#atelier-15) or [ask about a custom design for an e-paper display](https://norulab.com/en/watch-faces/#watch-face-licensing).
+
+**Free Garmin editions** · [Siq](https://norulab.com/garmin-watch-faces/siq/) · [Palmette](https://norulab.com/garmin-watch-faces/palmette/) · [Bauhaus](https://norulab.com/garmin-watch-faces/bauhaus/)
+
+**Wear OS 4+** · [Papier, a separate paid watch face](https://norulab.com/en/watch-faces/papier-wear-os/)
