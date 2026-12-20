@@ -39,3 +39,4 @@ jobs:
             .pio/build/*/collection-watchy-v3-merged.bin
             offline/.pio/build/*/Collection-V3-Offline-1.0.0.bin
           if-no-files-found: error
+          include-hidden-files: true
