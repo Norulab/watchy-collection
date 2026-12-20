@@ -6,6 +6,8 @@ Fifteen faces in one firmware for the SQFMI Watchy v2.0 and V3. Press **Down** o
 
 ![All 15 host-rendered previews, 10:08](preview.png)
 
+[Choose your Watchy board](https://norulab.com/en/watch-faces/#atelier-watchy) · [Français](https://norulab.com/fr/cadrans/#atelier-watchy) · [Español](https://norulab.com/es/esferas/#atelier-watchy) · [Català](https://norulab.com/ca/esferes/#atelier-watchy)
+
 The 200 × 200 monochrome renderer uses a custom pixel alphabet. It refreshes on minute changes and screen switches. These are e-paper interpretations without continuous animation.
 
 | Face | Reading |
