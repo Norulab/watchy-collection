@@ -36,7 +36,7 @@ Install PlatformIO Core 6.2.0 in a Python 3.11 environment. From this repository
 
 The host renderer and selector tests check 1,440 minute values for each of the 15 faces. Run `c++ -O2 -std=c++14 qa/render.cpp -o render && ./render > frames`. The output contains 15 grayscale frames of 40,000 bytes each. The preview uses a simulated display, so exact line rasterisation can vary. Physical testing is pending.
 
-[Build status](https://github.com/Norulab/watchy-collection/actions) · [Watchy setup](https://watchy.sqfmi.com/docs/getting-started/) · [Norulab](https://norulab.com/en/watch-faces/)
+[Build status](https://github.com/Norulab/watchy-collection/actions) · [Watchy setup](https://watchy.sqfmi.com/docs/getting-started/) · [Atelier and Papier in the SQFMI gallery](https://watchy.sqfmi.com/watchfaces/) · [Norulab](https://norulab.com/en/watch-faces/)
 
 Copyright 2026 Norulab. The watchface and build scripts are released under [GPL version 3](COPYING). The offline V3 driver incorporates SQFMI Watchy with its own licence and DSEG notices in offline/lib/WatchyOffline. Third-party framework and library licences remain applicable.
 
